@@ -1,6 +1,8 @@
 # Evaluation Flow of Innovus for LRF
 
-Cadence Innovus signoff flow for evaluating OpenROAD LRF (Lagrangian Relaxation) gate sizing optimization results, aligned with the methodology used in DPO (Du et al., ICCAD 2025).
+> **Notice:** The scripts in this repository were written and developed by XXXXX at XXXXX. However, the underlying Cadence Innovus commands and reports are copyrighted by Cadence. We thank Cadence for granting permission to share our research to help promote and foster the next generation of innovators.
+
+Cadence Innovus signoff flow for evaluating OpenROAD LRF (Lagrangian Relaxation) gate sizing optimization results, aligned with the methodology used in [XXXXX].
 
 ## Overview
 
@@ -146,7 +148,7 @@ In addition to timing and power, the script captures `report_constraint -all_vio
 
 ## References
 
-- Du et al., "Differentiable Physical Optimization", ICCAD 2025
+- [XXXXX], "Differentiable Physical Optimization"
 - ICCAD 2024 CAD Contest: [Scalable Logic Gate Sizing](https://github.com/NVlabs/CAD-Contest-2024-Gate-Sizing)
 - ASAP7 PDK: https://github.com/The-OpenROAD-Project/asap7
 - OpenROAD: https://github.com/The-OpenROAD-Project/OpenROAD

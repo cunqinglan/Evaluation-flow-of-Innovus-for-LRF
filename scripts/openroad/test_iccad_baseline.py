@@ -1,7 +1,7 @@
 """
 test_iccad_baseline.py — OpenROAD baseline flow for ICCAD 2024 benchmarks.
 
-Reproduces the "OpenROAD Buffering + Sizing" baseline from DPO (ICCAD 2025).
+Reproduces the "OpenROAD Buffering + Sizing" baseline from DPO [XXXXX].
 Flow:
   1. Load design (post-placement DEF from ICCAD benchmark)
   2. Estimate parasitics (placement-based)

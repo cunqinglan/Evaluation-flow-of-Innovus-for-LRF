@@ -1,5 +1,9 @@
+# This script was written and developed by XXXXX at XXXXX. However,
+# the underlying commands and reports are copyrighted by Cadence.
+# We thank Cadence for granting permission to share our research to help
+# promote and foster the next generation of innovators.
 ##############################################################################
-# invs_dpo_aligned_signoff.tcl — Innovus signoff aligned with DPO (Yufan Du)
+# invs_dpo_aligned_signoff.tcl — Innovus signoff aligned with DPO
 #
 # Differences from invs_egr_signoff.tcl:
 #   1. Use DPO's QRC file: qrcTechFile_typ03_scaled4xV06
